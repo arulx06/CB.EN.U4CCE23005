@@ -1,0 +1,28 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/arulx06/CB.EN.U4CCE23005#readme",
+  "bugs": {
+    "url": "https://github.com/arulx06/CB.EN.U4CCE23005/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arulx06/CB.EN.U4CCE23005.git"
+  },
+  "license": "ISC",
+  "author": "CB.EN.U4CCE23005",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
